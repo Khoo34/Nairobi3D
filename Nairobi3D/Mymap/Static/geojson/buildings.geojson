@@ -1,0 +1,27 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Building A",
+        "height": 40
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[36.8219, -1.2921], [36.8222, -1.2921], [36.8222, -1.2918], [36.8219, -1.2918], [36.8219, -1.2921]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Building B",
+        "height": 55
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[36.8224, -1.2922], [36.8227, -1.2922], [36.8227, -1.2919], [36.8224, -1.2919], [36.8224, -1.2922]]]
+      }
+    }
+  ]
+}

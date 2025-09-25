@@ -1,0 +1,27 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Main Street",
+        "road_type": "primary"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[36.8219, -1.2921], [36.8230, -1.2921]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "2nd Avenue",
+        "road_type": "secondary"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[36.8220, -1.2930], [36.8220, -1.2910]]
+      }
+    }
+  ]
+}
